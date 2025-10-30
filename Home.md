@@ -1,4 +1,4 @@
-<script type="application/ld+json">
+`<script type="application/ld+json">
 {
 "@context": "https://schema.org",
 "@graph": [
@@ -55,8 +55,7 @@
 
 ]
 }
-</script>``
-
+</script>`
 ![Web_Photo_Editor](https://github.com/user-attachments/assets/b577b7a8-6f3d-403c-8140-7d3c7e2c0c23)
 Vladimir Tsakanyan
 
